@@ -1,0 +1,145 @@
+*{
+    margin: 10px;
+    padding: 0;
+    font-family: "PT Sans", sans-serif;
+    background-image:url('https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWcwNHMzY3JwenhubHFpbjF2eGl0MTN1NHcxZnExZXZtcmFwcWY0ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/XT4205fT6oHc8BFwqh/giphy.gif');
+     color: white;
+    backdrop-filter: inherit;
+    text-align: center;
+    scroll-padding: linear-gradient(45deg, #ff6ec4, hsl(242, 87%, 71%));
+}
+.header{
+    display: flex;
+    justify-content:space-between;
+    align-items: end;   
+    padding: 20px;
+   text-shadow: 2px 2px 10px grey;
+   font-weight: bolder;
+   font-size: larger;
+}
+
+.profile-pic{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid white;
+    margin-right: 20px;
+}
+#home{
+    margin : 20x 0px;
+    text-align: center;
+}
+
+
+.nav{
+    display: flex;
+    gap: 20px;
+    
+}
+
+a{
+    text-decoration: none;
+     font-weight: bold;
+} 
+
+.other{
+    margin: 20px;
+    font-size: 20px;
+   
+}
+
+
+.other h2{
+    text-align: left;
+    margin: 30px 0px 10px 10px;
+    
+    
+}
+
+.other p{
+    text-align: left;
+    margin-left: 50px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.skills-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    text-align: center;
+}
+
+#id{
+ display: flex;
+    flex-direction: column;
+}
+
+button{
+    
+    color: whitesmoke;
+    
+}
+button:hover{
+    opacity: 0.3;
+    color:aqua;
+    transition :0.3s;
+
+}   
+.skills-section{
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid white;
+    border-radius: 10px;
+    width: 80px;
+    height: 80px;
+    background-color: red
+    
+}
+
+.project{
+    margin-top:100px;
+    padding: 1px;
+    width: 300px;
+    height: 320px;
+    border-radius: 10px;
+    border: 2px solid white;
+    text-align: center;
+}
+
+#projects{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    
+}
+
+button{
+    
+    border: 1px solid white;
+    padding: 10px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact_me{
+    display: inline-flex;
+    flex-direction: row;
+    width: 50px;
+    height: 50px;
+    padding: 0%;
+
+
+}
+
+
+.contact form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 300px;
+    margin-left:400px;
+}
